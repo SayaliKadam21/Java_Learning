@@ -1,0 +1,13 @@
+■ In java identifiers are the names we give to differrent elements in a program.
+
+■ Rules for writing identifiers-
+           1.Identifiers can contain letters(A-Z, a-z)
+           2.It can contain numbers(0-9)
+           3.It can contain underscore (_) and doller sign ($)
+           4.Identifiers cannot start with a number
+           5.Spaces are not allowed
+           6.Java is case sensitive language
+           7.Reserved keywords cannot be used as identifiers
+
+■ All java class names and interfaces names can be used as an identifiers but its not a good programming practice
+  because it reduces readability and creates confusion.
