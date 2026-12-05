@@ -1,0 +1,108 @@
+■ In java some words are reserved to represent some meaning or functionality, such type of words are called reserved words.
+
+-------------------------------------------------------------------------------------
+
+                                  Reserved words (53)
+                                          |
+                              ----------------------------
+                              |                          |
+
+                        Keywords (50)           Reserved Literals (3)
+
+                              |                          |
+                              |                          |----> true
+                    -----------------------              |----> false
+                    |                     |              |----> null
+
+            Used keywords (48)   Unused keywords (2)
+                                          |
+                                          |----> goto
+                                          |----> const
+                                      
+
+-----------------------------------------------------------------------------------
+
+■ Keywords For Data types----(8)
+         1.byte
+         2.short
+         3.int
+         4.long
+         5.float
+         6.double
+         7.boolean
+         8.char
+
+■ Keywords For Flow Control----(11)
+         1.if
+         2.else
+         3.switch
+         4.case
+         5.default
+         6.while
+         7.do
+         8.for
+         9.break
+        10.continue
+        11.return
+
+■ Keywords For Modifiers----(11)
+         1.public
+         2.private
+         3.protected
+         4.static
+         5.final
+         6.abstract
+         7.synchronized
+         8.native
+         9.strictfp (1.2v)
+        10.transient
+        11.volatile
+
+■ Keywords For Exception Handling----(6)
+         1.try
+         2.catch
+         3.finally
+         4.throw
+         5.throws
+         6.assert (1.4v)
+
+■ Class related keywords----(6)
+         1.class
+         2.interface
+         3.extends
+         4.implements
+         5.package
+         6.import
+
+■ Object related keywords----(4)
+         1.new
+         2.instanceof
+         3.super
+         4.this
+
+■ Return type keyword----(1)
+         1.void  [In java return type is mandatory If a method do not return anything then we declare that method with void return type]
+                 [In C language return type is optional, default return type is int] 
+
+■ Unused keywords----(2)
+         1.goto [Usage of goto created several problems In old languages hence sun people banned this keyword In java]
+         2.const [use final instead of const]
+
+*** If we use this unused keywords then we will get compile time errors ***
+
+■ Reserved Literals ----(3)
+         1.true  [Value For boolean data type]
+         2.false [Value For boolean data type]
+         3.null  [Default value For object referances]
+
+■ Enum (1.5v) ----(1)
+         We can use enum to define group of named constants
+         enum month{
+           Jan, Feb, March,......;
+         }
+
+
+■ All keywords contains only lower case letters.
+■ In java we only have 'new' keyword, there is no 'delete' keyword because destruction of useless object is a responsibility of
+  garbage collector.
+■ strictfp, assert, enum are the new eywords In java.
