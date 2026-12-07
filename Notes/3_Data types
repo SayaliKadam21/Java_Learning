@@ -1,0 +1,9 @@
+1.In java every variable and every expression has some type.
+2.Each and every data type is clearly defined.
+3.Every assignment should be checked by compiler for type compatibility.
+4.Becasue of above reasons we can conclude that java is a strongly typed language.
+
+
+JAVA IS NOT CONSIDERED AS PURE OBJECT-ORIENTED PROGRAMMING LANGUAGE BECAUSE,
+SEVERAL OOP FEATURES ARE NOT SATISFIED BY JAVA. (like operator overloading, multiple inheritance,etc.)
+MOREOVER WE ARE DEPENDING ON PRIMITIVE DATATYPES WHICH ARE NON OBJECTS.
