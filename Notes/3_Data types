@@ -7,3 +7,88 @@
 ■ JAVA IS NOT CONSIDERED AS PURE OBJECT-ORIENTED PROGRAMMING LANGUAGE BECAUSE,
   SEVERAL OOP FEATURES ARE NOT SATISFIED BY JAVA. (like operator overloading, multiple inheritance,etc.)
   MOREOVER WE ARE DEPENDING ON PRIMITIVE DATATYPES WHICH ARE NON OBJECTS.
+
+-----------------------------------------------------------------------------------------------------------------
+
+
+                                     Primitive data types 
+                                      |                |
+                           Numeric datatype         Non-numeric datatype       
+                           |              |            |---> char
+                     Integral     floating point       |---> boolean
+                     |---> byte       |---> float
+                     |---> short      |---> double
+                     |---> int       
+                     |---> long
+
+
+-------------------------------------------------------------------------------------------------------------------
+1) INTEGRAL DATATYPES -->
+■ byte -
+           size : 1 byte (8 bits)
+      max_value : +127
+      min_value : -128
+          range : -128 to 127
+
+*** Positive numbers are represented directly in a memory whereas negative numbers represented in 2's compliment form ***
+[BYTE IS THE BEST CHOICE IF WE WANT TO HANDLE DATA IN TERMS OF STREAMS EITHER FROM FILE OR FROM NETWORK]
+
+
+■ short -
+    It is most rarely used datatype in java
+          size : 2 bytes (16 bits)
+         range : -2^15 to 2^15-1 (-32768 to 32767)
+
+    short datatype is best suitable for 16 bit processors like 8050 but these processors are completely out-dated
+    hence corresponding short datatype is also out-dated datatype.
+
+
+■ int -
+    It is most commonly used datatype in java
+          size : 4 bytes (32 bits)
+         range : -2^31 to 2^31-1 (-2147483648 to 2147483647)
+
+
+■ long -
+   Sometimes int may not enough to hold long values then we should go for long type
+          size : 8 bytes (64 bits)
+         range : -2^63 to 2^63-1
+
+
+ALL THE ABOVE DATA TYPES USED FOR REPRESENTING ONLY INTEGRAL VALUES, IF WE WANT TO REPRESENT FLOATING POINT VALUES
+THEN WE SHOULD GO FOR FLOATING POINT DATATYPES
+
+____________________________________________________________________________________________
+
+2) FLOATING POINT DATATYPES -->
+ 
+■ float -                                                ■ double -
+1. 5 to 6 places of accuracy                             1. 14 to 15 places of accuracy
+2. single precision                                      2. double precision
+3. size  : 4 bytes                                       3. size  : 8 bytes
+4. range :-1.7e38 to 1.7e38                              4. range : -3.4e308 to 3.4e308
+
+____________________________________________________________________________________________
+
+
+3) NON-NUMERIC DATATYPES -->
+
+■ boolean -
+      size : Not applicable (virtual machine dependent)
+     range : Not applicable (but allowed values are true/false)
+
+
+■ char -
+    1. Old languages (like c or c++) are ASCII code based and the number of different allowed ASCII characters are <= 256,
+       to represent these 256 characters 8 bits are enough hence the size of char in old languages is 1 byte.
+    2. But java is Unicode based and the number of different unicode characters are > 256 and <=65536,
+       to represent these many characters 8 bits may not enough so compulsory we should go for 16 bits hence the size of char in java is 2 bytes.
+
+       size : 2 bytes
+      range : 0 to 65535
+
+
+____________________________________________________________________________________________
+
+
+■ null - null is the default value for object referance and we can't apply for primitives then we will get compile time error. 
