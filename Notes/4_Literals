@@ -32,8 +32,14 @@ INTEGRAL LITERALS :-
              ● Ex. int x = 0X10;
 
 
-
 This are only possible ways to specify literal values for integral data types.
 
 By default every integral literal is of int type but we can specify explicitly as long type by suffixed
 with small "l" or capital "L".
+
+There is no direct way to specify byte and short literals explicitly but indirectly we can specify- 
+ ● Whenever we are assigning integral literal to the byte variable and if the value within
+   the range of byte then compiler treats it automatically as byte literal, similarly short
+   literal also.
+
+
