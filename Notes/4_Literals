@@ -49,3 +49,13 @@ FLOATING POINT LITERALS:-
            ● By default every floating point literal is of double type and hence we can't assign directly to the float variable,
              but we can specify floating point literal as float type by suffixed with small 'f' or capital 'F'.
 
+           ● We can specify explicitly floating point literal as double type by suffixed with small 'd' or capital 'D'
+             off course this convention is not required.
+
+           ● Example:-
+                  1. double d = 123.456D;  ✔️
+                  2. float f = 123.456d;   ❌
+                     Compile time error :- Possible loss of precision
+                     Found              :- double
+                     Required           :- float 
+
