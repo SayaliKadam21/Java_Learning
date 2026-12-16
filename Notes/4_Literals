@@ -31,4 +31,6 @@ INTEGRAL LITERALS :-
              ● The literal value should be prefixed with 0x or 0X.
              ● Ex. int x = 0X10;
 
-             
+
+
+Tiis are only possible ways to specify literal values for integral data types.
