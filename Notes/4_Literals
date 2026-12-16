@@ -33,4 +33,7 @@ INTEGRAL LITERALS :-
 
 
 
-Tiis are only possible ways to specify literal values for integral data types.
+This are only possible ways to specify literal values for integral data types.
+
+By default every integral literal is of int type but we can specify explicitly as long type by suffixed
+with small "l" or capital "L".
