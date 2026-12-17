@@ -118,3 +118,38 @@ BOOLEAN LITERALS:-
                   Found              :- java.lang.String
                   Required           :- boolean
 
+____________________________________________________________________________________________________________________________________________
+
+
+CHAR LITERALS:-
+          ● We can specify char literal as single character within single quotes.
+                  char ch = 'a';
+
+          ● char ch = a;
+                  Compile time error :- Cannot find symbol
+                  Symbol             :- variable a
+                  Location           :- class Test
+
+          ● char ch = "a";
+                  Compile time error :- Incompatible types
+                  Found              :- java.lang.String
+                  Required           :- char
+
+          ● char ch = 'ab';
+                  Compile time error 1 :- Unclosed char literal
+                  Compile time error 2 :- Unclosed char literal              
+                  Compile time error 3 :- Not a statement
+
+
+          ● We can specify char literal as integral literal which represents unicode value of the character and that integral literal can be 
+            specified either in decimal, octal or hexadecimal foems but allowed range is 0 to 65535.
+
+          ● Example:-
+               1. char ch = 97;      ✔️
+               2. char ch = 0Xface;  ✔️
+               3. char ch = 65535;   ✔️
+               4. char ch = 65536;   ❌
+                  Compile time error :- Possible loss of precision
+                  Found              :- int
+                  Required           :- char
+                  
