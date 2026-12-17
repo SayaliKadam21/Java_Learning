@@ -59,3 +59,11 @@ FLOATING POINT LITERALS:-
                      Found              :- double
                      Required           :- float 
 
+          ● We can specify floating point literals only in decimal form and we can't specify in octal and hexadecimal forms.
+
+          ● Example:-
+                  1. double d = 123.456;    ✔️
+                  2. double d = 0123.456;   ✔️....(This is decimal literal not octal literal)
+                  3. double d = 0X123.456;  ❌
+                     Compile time error :- Malformed floating point literal
+
